@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <style>   
+* {
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial, sans-serif;
+}
+
+.login {
+    background-color: white;
+    text-align: center;
+    width: 100%;
+    max-width: 360px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.login h1 {
+    font-size: 28px;
+}
+
+.login h3 {
+    color: gray;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.login form {
+    text-align: left;
+}
+
+.login input[type="email"],
+.login input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.login input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login h4 {
+    text-align: center;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+.login a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+/* Mobile devices */
+@media (max-width: 480px) {
+    .login {
+        padding: 22px;
+    }
+
+    .login h1 {
+        font-size: 24px;
+    }
+}
+
+/* Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+    .login {
+        max-width: 400px;
+    }
+}
+
+/* Large screens */
+@media (min-width: 1200px) {
+    .login {
+        max-width: 380px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div class="login">
+        <h1>Welcome Back!</h1>
+        <h3>Login to your account</h3>
+     <div class="bg-white shadow rounded p-4"></div>
+    <form action="login.php" method="post">
+        <div><label for="Email Address"> Email Address</label>
+        </div>
+        <input type="email" placeholder="someone@example.com" />
+        <br><br>
+         
+        <div>
+        <label for="password">Password</label>
+        </div>
+        <input type="password"  placeholder="Enter your password"><br><br>
+
+        <input type="submit" vale="Login"class="btn btn-primary">
+        <h4>Don't have an account? <a href="signup.html">Sign up</a></h4>
+        </form>
+    </div>
+        </body>
+</body>
+</html>
