@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>Admission | Sunbeam Institute</title><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">SUNBEAM <span>Institute</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="admission.html">Admission</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="nav-link nav-register" href="signup.html">Register</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<header class="page-hero"><div class="container"><p class="eyebrow">TAKE THE NEXT STEP</p><h1>Admission Enquiry</h1><p>Share your details and the course you are interested in.</p></div></header>
+<main><section class="section container">
+  <div class="form-panel"><h2 class="text-center">Enquiry Form</h2><p class="text-center muted">Fill in the details below.</p>
+  <form id="admissionForm">
+    <div class="row g-3">
+      <div class="col-md-6"><label class="form-label" for="name">Full Name</label><input class="form-control" id="name" name="name" type="text" placeholder="Enter your name" required></div>
+      <div class="col-md-6"><label class="form-label" for="email">Email Address</label><input class="form-control" id="email" name="email" type="email" placeholder="name@example.com" required></div>
+      <div class="col-md-6"><label class="form-label" for="phone">Mobile Number</label><input class="form-control" id="phone" name="phone" type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" required></div>
+      <div class="col-md-6"><label class="form-label" for="course">Select Course</label><select class="form-select" id="course" name="course" required><option value="">Choose a course</option><option>Advanced Computing</option><option>Big Data Analytics</option><option>Embedded Systems</option><option>Mobile Computing</option><option>IT Infrastructure and Systems Security</option><option>Artificial Intelligence and Data Science</option><option>Other</option></select></div>
+      <div class="col-12"><label class="form-label" for="qualification">Highest Qualification</label><input class="form-control" id="qualification" name="qualification" type="text" placeholder="e.g. B.E., B.Tech, B.Sc." required></div>
+      <div class="col-12"><label class="form-label" for="address">Address</label><textarea class="form-control" id="address" name="address" rows="3" placeholder="Enter your address" required></textarea></div>
+      <div class="col-12"><button class="btn btn-primary w-100" type="submit">Submit Enquiry</button></div>
+    </div>
+    <p id="formMessage" class="success-message mt-3" role="status"></p>
+  </form></div>
+</section></main>
+<footer class="site-footer">
+  <div class="container">
+    <h4>SUNBEAM Institute of Information Technology</h4>
+    <p>Professional IT education, training and career development.</p>
+    <p><a href="index.html">Home</a> · <a href="courses.html">Courses</a> · <a href="admission.html">Admission</a> · <a href="contact.html">Contact</a></p>
+    <small>© 2026 Sunbeam Institute of Information Technology. Student assignment website.</small>
+  </div>
+</footer>
+<script>
+document.getElementById("admissionForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+  document.getElementById("formMessage").textContent = "Thank you! Your enquiry has been recorded for this demo.";
+  this.reset();
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>
