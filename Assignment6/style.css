@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #edf5ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+
+.heading span {
+    font-size: 45px;
+    color: #1766c2;
+}
+
+.heading h1 {
+    font-size: 36px;
+    color: #111;
+}
+
+.counter-box {
+    background-color: #eeeeee;
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.counter-box h2 {
+    font-size: 85px;
+    color: black;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 55px;
+}
+
+button {
+    padding: 17px 22px;
+    border: none;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.decrement {
+    background-color: #d92720;
+}
+
+.increment {
+    background-color: #218b35;
+}
+
+.reset {
+    background-color: #737373;
+}
+
+.examples {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.example-card {
+    flex: 1;
+    text-align: center;
+    padding: 20px 10px;
+    border: 2px solid #e0e5ed;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.example-card h2 {
+    font-size: 55px;
+    margin-bottom: 8px;
+}
+
+.example-card p {
+    font-size: 17px;
+}
+
+.positive {
+    color: green;
+}
+
+.negative {
+    color: #c62828;
+}
+
+.zero {
+    color: black;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 22px 15px;
+    }
+
+    .heading h1 {
+        font-size: 25px;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 14px;
+    }
+
+    .examples {
+        flex-direction: column;
+    }
+}
